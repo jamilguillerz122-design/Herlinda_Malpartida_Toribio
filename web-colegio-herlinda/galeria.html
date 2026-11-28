@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Galería fotográfica de ambientes de la I.E. N.° 22309 Herlinda Malpartida Toribio en La Tinguiña, Ica: patio, salón de reuniones y salones 1A, 1C, 1D, 2A y 2B.">
+    <meta name="keywords" content="galeria IE 22309, Herlinda Malpartida Toribio, patio, salon de reunion, salon 1A, salon 1C, salon 1D, salon 2A, salon 2B, La Tinguiña, Ica">
+    <meta name="robots" content="index, follow">
+    <title>Galería | I.E. N.° 22309 "Herlinda Malpartida Toribio"</title>
+    <link rel="icon" type="image/png" href="img/escudo.png">
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts: Montserrat y Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Hoja de Estilos Institucional -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="arriba">
+
+    <!-- FRANJA SUPERIOR INSTITUCIONAL -->
+    <header class="bg-institucional-rojo text-white py-2 small">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <div class="fw-semibold">
+                <i class="bi bi-building me-1 text-institucional-dorado"></i>
+                I.E. N.° 22309 "HERLINDA MALPARTIDA TORIBIO" — LA TINGUIÑA, ICA
+            </div>
+            <div class="mt-1 mt-md-0">
+                <span class="me-3"><i class="bi bi-hash"></i> Cód. Modular: <strong>0276733</strong></span>
+                <span><i class="bi bi-geo-alt"></i> Cód. Local: <strong>211875</strong></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- BARRA DE NAVEGACIÓN PRINCIPAL -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm border-bottom-dorado py-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="img/escudo.png" alt="Escudo I.E. 22309" class="logo-institucional">
+                </div>
+                <div>
+                    <span class="d-block fw-bold text-institucional-rojo fs-4 lh-1 font-title">I.E. N.° 22309</span>
+                    <span class="d-block text-dark fw-semibold small mt-1">Herlinda Malpartida Toribio</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                <ul class="navbar-nav gap-lg-3 fw-medium">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="educacion.html">Oferta Educativa</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold text-institucional-rojo" href="galeria.html">Galería</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ENCABEZADO DE SECCIÓN -->
+    <section class="bg-institucional-carbon text-white py-5 border-bottom-dorado">
+        <div class="container text-center">
+            <span class="badge bg-institucional-dorado text-dark fw-bold mb-2 px-3 py-2">INFRAESTRUCTURA REAL — LA TINGUIÑA, ICA</span>
+            <h1 class="fw-bold font-title display-6 mb-2">Galería de Ambientes Institucionales</h1>
+            <p class="lead text-light opacity-75 mx-auto col-lg-8 mb-0">
+                Recorrido fotográfico por el patio, el salón de reuniones y las aulas de primer y segundo grado de la I.E. N.° 22309 "Herlinda Malpartida Toribio".
+            </p>
+        </div>
+    </section>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5">
+
+        <!-- FILTROS POR AMBIENTE REAL -->
+        <div class="text-center mb-4">
+            <h2 class="fw-bold font-title text-institucional-rojo">Espacios y Aulas de Nuestra Institución</h2>
+            <p class="text-muted mb-3">Filtra por ambiente o haz clic en cualquier fotografía para verla ampliada</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2" id="filtrosGaleria">
+                <button type="button" class="btn btn-sm fw-bold px-3 py-2 bg-institucional-rojo text-white filtro-btn active" data-filter="todos">
+                    <i class="bi bi-grid-fill me-1"></i> Todos los Ambientes
+                </button>
+                <button type="button" class="btn btn-outline-danger btn-sm fw-semibold px-3 py-2 filtro-btn" data-filter="patio-reunion">
+                    <i class="bi bi-building me-1"></i> Patio y Salón de Reunión
+                </button>
+                <button type="button" class="btn btn-outline-danger btn-sm fw-semibold px-3 py-2 filtro-btn" data-filter="primer-grado">
+                    <i class="bi bi-door-open-fill me-1"></i> Aulas 1.° Grado (1A, 1C, 1D)
+                </button>
+                <button type="button" class="btn btn-outline-danger btn-sm fw-semibold px-3 py-2 filtro-btn" data-filter="segundo-grado">
+                    <i class="bi bi-easel-fill me-1"></i> Aulas 2.° Grado (2A, 2B)
+                </button>
+            </div>
+        </div>
+
+        <!-- CUADRÍCULA FOTOGRÁFICA DE AMBIENTES REALES -->
+        <div class="row g-4 mb-5" id="contenedorGaleria">
+
+            <!-- 1. Patio Principal -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="patio-reunion">
+                <div class="card h-100 shadow-sm border-0 border-top-rojo overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/patio1.jpeg" class="card-img-top" alt="Patio principal de la I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-rojo position-absolute top-0 end-0 m-2">Patio</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-geo-alt-fill text-institucional-dorado me-1"></i> Área Común Institucional</small>
+                        <h3 class="h5 fw-bold font-title">Patio Principal — Vista General</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Espacio abierto destinado a formaciones cívicas, actividades escolares, recreación y convivencia estudiantil.
+                        </p>
+                        <button type="button" class="btn btn-outline-danger btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Patio Principal — Vista General"
+                            data-categoria="Patio • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Registro fotográfico real del patio escolar en el distrito de La Tinguiña, Ica, escenario de actividades cívicas, formativas y recreativas."
+                            data-imagen="img/patio1.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Patio Secundario / Recreación -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="patio-reunion">
+                <div class="card h-100 shadow-sm border-0 border-top-dorado overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/patio2.jpeg" loading="lazy" class="card-img-top" alt="Patio y zonas de circulación I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-dorado text-dark fw-bold position-absolute top-0 end-0 m-2">Patio</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-geo-alt-fill text-institucional-dorado me-1"></i> Infraestructura Escolar</small>
+                        <h3 class="h5 fw-bold font-title">Patio y Zonas de Circulación</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Áreas de desplazamiento seguro entre pabellones y aulas para estudiantes, docentes y visitantes.
+                        </p>
+                        <button type="button" class="btn btn-outline-warning text-dark btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Patio y Zonas de Circulación"
+                            data-categoria="Patio • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Vista real del patio y sectores de circulación que conectan las aulas de la institución educativa."
+                            data-imagen="img/patio2.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Salón de Reuniones -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="patio-reunion">
+                <div class="card h-100 shadow-sm border-0 border-top-rojo overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon_reunion.jpeg" loading="lazy" class="card-img-top" alt="Salón de Reunión I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-rojo position-absolute top-0 end-0 m-2">Salón de Reunión</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-people-fill text-institucional-dorado me-1"></i> Gestión y Coordinación</small>
+                        <h3 class="h5 fw-bold font-title">Salón de Reuniones</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Ambiente acondicionado para reuniones colegiadas, coordinación pedagógica, acuerdos institucionales y encuentros con familias.
+                        </p>
+                        <button type="button" class="btn btn-outline-danger btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón de Reuniones"
+                            data-categoria="Salón de Reunión • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Espacio real destinado a reuniones de trabajo docente, planificación curricular y atención institucional."
+                            data-imagen="img/salon_reunion.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Salón 1A -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="primer-grado">
+                <div class="card h-100 shadow-sm border-0 border-top-dorado overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon1a.jpeg" loading="lazy" class="card-img-top" alt="Salón 1A - I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-dorado text-dark fw-bold position-absolute top-0 end-0 m-2">Salón 1A</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-door-open-fill text-institucional-dorado me-1"></i> Aula de Clase</small>
+                        <h3 class="h5 fw-bold font-title">Salón 1A</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Aula de aprendizaje organizada para el desarrollo de sesiones de clase, lectura y actividades colaborativas.
+                        </p>
+                        <button type="button" class="btn btn-outline-warning text-dark btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón 1A"
+                            data-categoria="Primer Grado • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Fotografía real del Salón 1A de la institución educativa en La Tinguiña, Ica."
+                            data-imagen="img/salon1a.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Salón 1C -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="primer-grado">
+                <div class="card h-100 shadow-sm border-0 border-top-rojo overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon1c.jpeg" loading="lazy" class="card-img-top" alt="Salón 1C - I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-rojo position-absolute top-0 end-0 m-2">Salón 1C</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-door-open-fill text-institucional-dorado me-1"></i> Aula de Clase</small>
+                        <h3 class="h5 fw-bold font-title">Salón 1C</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Ambiente escolar habilitado para el trabajo pedagógico diario y el acompañamiento cercano a los estudiantes.
+                        </p>
+                        <button type="button" class="btn btn-outline-danger btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón 1C"
+                            data-categoria="Primer Grado • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Fotografía real del Salón 1C de la I.E. N.° 22309 'Herlinda Malpartida Toribio'."
+                            data-imagen="img/salon1c.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Salón 1D -->
+            <div class="col-md-6 col-lg-4 item-galeria" data-category="primer-grado">
+                <div class="card h-100 shadow-sm border-0 border-top-dorado overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon1d.jpeg" loading="lazy" class="card-img-top" alt="Salón 1D - I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 220px; object-fit: cover;">
+                        <span class="badge bg-institucional-dorado text-dark fw-bold position-absolute top-0 end-0 m-2">Salón 1D</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-door-open-fill text-institucional-dorado me-1"></i> Aula de Clase</small>
+                        <h3 class="h5 fw-bold font-title">Salón 1D</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Espacio educativo dispuesto para fomentar la participación activa, la creatividad y los hábitos de estudio.
+                        </p>
+                        <button type="button" class="btn btn-outline-warning text-dark btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón 1D"
+                            data-categoria="Primer Grado • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Fotografía real del Salón 1D de la institución educativa en La Tinguiña, Ica."
+                            data-imagen="img/salon1d.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Salón 2A -->
+            <div class="col-md-6 col-lg-6 item-galeria" data-category="segundo-grado">
+                <div class="card h-100 shadow-sm border-0 border-top-rojo overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon2a.jpeg" loading="lazy" class="card-img-top" alt="Salón 2A - I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 230px; object-fit: cover;">
+                        <span class="badge bg-institucional-rojo position-absolute top-0 end-0 m-2">Salón 2A</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-easel-fill text-institucional-dorado me-1"></i> Aula de Segundo Grado</small>
+                        <h3 class="h5 fw-bold font-title">Salón 2A</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Aula acondicionada para el fortalecimiento de competencias comunicativas, matemáticas y de convivencia escolar.
+                        </p>
+                        <button type="button" class="btn btn-outline-danger btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón 2A"
+                            data-categoria="Segundo Grado • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Fotografía real del Salón 2A de la institución educativa en La Tinguiña, Ica."
+                            data-imagen="img/salon2a.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Salón 2B -->
+            <div class="col-md-6 col-lg-6 item-galeria" data-category="segundo-grado">
+                <div class="card h-100 shadow-sm border-0 border-top-dorado overflow-hidden">
+                    <div class="position-relative">
+                        <img src="img/salon2b.jpeg" loading="lazy" class="card-img-top" alt="Salón 2B - I.E. N.° 22309 Herlinda Malpartida Toribio" style="height: 230px; object-fit: cover;">
+                        <span class="badge bg-institucional-dorado text-dark fw-bold position-absolute top-0 end-0 m-2">Salón 2B</span>
+                    </div>
+                    <div class="card-body p-4 d-flex flex-column">
+                        <small class="text-muted mb-1"><i class="bi bi-easel-fill text-institucional-dorado me-1"></i> Aula de Segundo Grado</small>
+                        <h3 class="h5 fw-bold font-title">Salón 2B</h3>
+                        <p class="text-muted small flex-grow-1">
+                            Entorno de aprendizaje orientado a la consolidación de saberes, expresión oral y trabajo en equipo.
+                        </p>
+                        <button type="button" class="btn btn-outline-warning text-dark btn-sm fw-semibold mt-2 ver-foto-btn"
+                            data-bs-toggle="modal" data-bs-target="#modalFoto"
+                            data-titulo="Salón 2B"
+                            data-categoria="Segundo Grado • I.E. N.° 22309 'Herlinda Malpartida Toribio'"
+                            data-descripcion="Fotografía real del Salón 2B de la I.E. N.° 22309 'Herlinda Malpartida Toribio'."
+                            data-imagen="img/salon2b.jpeg">
+                            <i class="bi bi-zoom-in me-1"></i> Ampliar fotografía
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- RESUMEN DE AMBIENTES REGISTRADOS -->
+        <section class="card shadow-sm border-0 border-top-rojo bg-light">
+            <div class="card-body p-4 p-md-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-5">
+                        <span class="badge bg-institucional-rojo mb-2">RECORRIDO COMPLETO</span>
+                        <h2 class="h4 fw-bold font-title text-institucional-rojo mb-3">Ambientes Documentados en el Portal</h2>
+                        <p class="text-muted small mb-0">
+                            Cada espacio mostrado en esta galería corresponde a la infraestructura real de la I.E. N.° 22309 "Herlinda Malpartida Toribio" en La Tinguiña, Ica, permitiendo a las familias conocer previamente los entornos escolares.
+                        </p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="list-group shadow-sm">
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h3 class="h6 fw-bold font-title mb-0">Patio y Salón de Reuniones</h3>
+                                    <small class="text-muted">Espacios comunes de formación, recreación y gestión institucional.</small>
+                                </div>
+                                <span class="badge bg-institucional-rojo">Patio / Reunión</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h3 class="h6 fw-bold font-title mb-0">Aulas de Primer Grado (1A, 1C y 1D)</h3>
+                                    <small class="text-muted">Salones habilitados para el desarrollo de competencias en primer grado.</small>
+                                </div>
+                                <span class="badge bg-institucional-dorado text-dark fw-bold">1A • 1C • 1D</span>
+                            </div>
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h3 class="h6 fw-bold font-title mb-0">Aulas de Segundo Grado (2A y 2B)</h3>
+                                    <small class="text-muted">Ambientes destinados al fortalecimiento académico en segundo grado.</small>
+                                </div>
+                                <span class="badge bg-institucional-carbon text-institucional-dorado">2A • 2B</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE AMPLIACIÓN DE FOTOGRAFÍA -->
+    <div class="modal fade" id="modalFoto" tabindex="-1" aria-labelledby="modalFotoTitulo" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 shadow">
+                <div class="modal-header bg-institucional-rojo text-white">
+                    <div>
+                        <small class="text-institucional-dorado fw-bold d-block" id="modalFotoCategoria"></small>
+                        <h5 class="modal-title font-title fw-bold" id="modalFotoTitulo"></h5>
+                    </div>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-0">
+                    <img src="" id="modalFotoImagen" class="img-fluid w-100" alt="Vista ampliada" style="max-height: 440px; object-fit: cover;">
+                    <div class="p-4">
+                        <p class="text-muted mb-0" id="modalFotoDescripcion"></p>
+                    </div>
+                </div>
+                <div class="modal-footer bg-light">
+                    <span class="small text-muted me-auto">I.E. N.° 22309 "Herlinda Malpartida Toribio" — La Tinguiña, Ica</span>
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTÓN VOLVER ARRIBA -->
+    <a href="#arriba" class="btn bg-institucional-dorado text-dark fw-bold shadow position-fixed bottom-0 end-0 m-4 rounded-circle d-flex align-items-center justify-content-center" style="width: 46px; height: 46px; z-index: 1030;" title="Volver arriba" aria-label="Volver arriba">
+        <i class="bi bi-arrow-up fs-5"></i>
+    </a>
+
+    <!-- PIE DE PÁGINA UNIFORME -->
+    <footer class="bg-institucional-carbon text-white pt-5 pb-3 mt-5 border-top-dorado">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <h4 class="h6 fw-bold font-title text-institucional-dorado text-uppercase">I.E. N.° 22309 "Herlinda Malpartida Toribio"</h4>
+                    <p class="small text-light opacity-75">
+                        Institución educativa pública comprometida con la formación académica, ética y ciudadana en el distrito de La Tinguiña, provincia y región Ica.
+                    </p>
+                    <span class="badge bg-institucional-rojo">Cód. Modular: 0276733</span>
+                    <span class="badge bg-secondary ms-1">Cód. Local: 211875</span>
+                </div>
+                <div class="col-lg-3">
+                    <h4 class="h6 fw-bold font-title text-institucional-dorado text-uppercase">Enlaces Rápidos</h4>
+                    <ul class="list-unstyled small">
+                        <li class="mb-1"><a href="index.html" class="text-light text-decoration-none opacity-75">Inicio</a></li>
+                        <li class="mb-1"><a href="nosotros.html" class="text-light text-decoration-none opacity-75">Nosotros</a></li>
+                        <li class="mb-1"><a href="educacion.html" class="text-light text-decoration-none opacity-75">Oferta Educativa</a></li>
+                        <li class="mb-1"><a href="galeria.html" class="text-light text-decoration-none opacity-75">Galería</a></li>
+                        <li><a href="contacto.html" class="text-light text-decoration-none opacity-75">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="h6 fw-bold font-title text-institucional-dorado text-uppercase">Ubicación Institucional</h4>
+                    <p class="small text-light opacity-75 mb-1"><i class="bi bi-geo-alt-fill text-institucional-dorado me-1"></i> Distrito de La Tinguiña, Ica - Perú</p>
+                    <p class="small text-light opacity-75 mb-1"><i class="bi bi-clock-fill text-institucional-dorado me-1"></i> Turno de Atención: Mañana y Tarde</p>
+                    <p class="small text-light opacity-75 mb-0"><i class="bi bi-globe text-institucional-dorado me-1"></i> Portal Web Informativo Oficial</p>
+                </div>
+            </div>
+            <hr class="border-secondary my-4">
+            <div class="text-center small text-light opacity-75">
+                &copy; 2026 I.E. N.° 22309 "Herlinda Malpartida Toribio" — La Tinguiña, Ica. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script de Filtros y Modal Dinámico de la Galería -->
+    <script>
+        const botonesFiltro = document.querySelectorAll('.filtro-btn');
+        const itemsGaleria = document.querySelectorAll('.item-galeria');
+
+        botonesFiltro.forEach(boton => {
+            boton.addEventListener('click', () => {
+                botonesFiltro.forEach(btn => {
+                    btn.classList.remove('bg-institucional-rojo', 'text-white', 'fw-bold');
+                    btn.classList.add('btn-outline-danger');
+                });
+                boton.classList.remove('btn-outline-danger');
+                boton.classList.add('bg-institucional-rojo', 'text-white', 'fw-bold');
+
+                const filtro = boton.getAttribute('data-filter');
+                itemsGaleria.forEach(item => {
+                    if (filtro === 'todos' || item.getAttribute('data-category') === filtro) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        const modalFoto = document.getElementById('modalFoto');
+        modalFoto.addEventListener('show.bs.modal', event => {
+            const boton = event.relatedTarget;
+            document.getElementById('modalFotoTitulo').textContent = boton.getAttribute('data-titulo');
+            document.getElementById('modalFotoCategoria').textContent = boton.getAttribute('data-categoria');
+            document.getElementById('modalFotoDescripcion').textContent = boton.getAttribute('data-descripcion');
+            document.getElementById('modalFotoImagen').src = boton.getAttribute('data-imagen');
+        });
+    </script>
+</body>
+</html>
